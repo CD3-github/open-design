@@ -1,0 +1,22 @@
+{
+  "$schema": "https://open-design.ai/schemas/plugin.v1.json",
+  "specVersion": "1.0.0",
+  "name": "atlasnova-pos-goldmine-demo-video-direction-handoff-mrp7z7fp",
+  "title": "AtlasNova × POS \"Goldmine\" — Demo Video Direction & Handoff",
+  "version": "0.1.0",
+  "description": "> Handoff for continuing this work in **Open Design** (code-first, motion from code). > Read this first, then `SCRIPT.md`, the landing-page design system, and the > `atlasnova-demo-video` skill. The old `STORYBOARD.md` a",
+  "od": {
+    "kind": "skill",
+    "taskKind": "new-generation",
+    "context": {
+      "skills": [
+        {
+          "path": "./SKILL.md"
+        }
+      ]
+    },
+    "capabilities": [
+      "prompt:inject"
+    ]
+  }
+}
